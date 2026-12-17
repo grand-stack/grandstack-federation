@@ -1,6 +1,6 @@
 # Copyright (c) "Neo4j"
 # Neo4j Sweden AB [http://neo4j.com]
-FROM ghcr.io/graphql-hive/gateway:3.0.1@sha256:e0814a0d22de388422d9589a092a5087f36087b5f818434290f2f6151d8f67e6
+FROM ghcr.io/graphql-hive/gateway:3.2.0@sha256:a29b5283035851d4c620eaa86909dd7f583675ae4e26564206cced4a3f992122
 # The supergraph is composed by `npm run compose` and committed; the config only imports what the image already has.
 COPY supergraph.graphql gateway.config.ts /gateway/
 CMD ["supergraph"]
