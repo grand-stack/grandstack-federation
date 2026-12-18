@@ -27,8 +27,8 @@
   "devDependencies": {
     "@graphql-hive/gateway": "3.1.0",
     "@graphql-mesh/compose-cli": "1.8.4",
-    "@types/node": "26.6.11",
-    "tsx": "4.23.15",
+    "@types/node": "26.6.12",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
